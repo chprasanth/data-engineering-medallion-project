@@ -1,0 +1,4 @@
+customer_id,name,city,updated_at
+101,Ram,Hyderabad,2024-01-01 10:00:00
+102,John,Mumbai,2024-01-02 11:00:00
+101,Ram,Bangalore,2024-02-01 09:00:00
